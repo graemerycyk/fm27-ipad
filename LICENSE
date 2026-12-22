@@ -1,0 +1,72 @@
+FM27 on iPad
+Non-commercial licence, version 1.0
+21 December 2026
+
+Copyright (c) 2026 graemerycyk, for the original contributions covered below.
+
+1. Scope
+
+This licence covers the original, copyrightable contributions to this project
+that graemerycyk owns or is authorised to license on these terms. They may
+include source code, changes to existing files, tests and documentation. In
+a file containing material from several sources, these terms apply only to
+the covered contributions.
+
+Ross Fisher's macos-on-ios-public material remains available under its MIT
+licence in LICENSES/MIT.txt. Keep its copyright and permission notices as
+required by that licence. Other third-party material remains subject to its
+own terms. No rights in any game, game assets, trade marks, accounts or
+signing credentials are granted here.
+
+Earlier grants, including MIT permissions for earlier FM24 releases, remain
+in effect. These terms do not restrict rights available under another grant
+or applicable law, including copyright exceptions. They do not restrict
+independently written implementations of the same ideas or functionality.
+
+2. Free non-commercial use
+
+Subject to the conditions below, graemerycyk grants you a worldwide,
+non-exclusive, royalty-free licence to use, run, copy, study, modify and
+share the covered contributions for non-commercial purposes. Personal play
+and unpaid community development are examples. No fee, subscription or
+request for permission is required for uses within this grant.
+
+3. Commercial use requires prior written permission
+
+You must obtain a separate written licence from graemerycyk before using
+the covered contributions, including modified versions, for commercial
+purposes. Commercial purposes include use for commercial advantage or
+compensation, internal development or testing of a commercial product,
+integration into a commercial game or service, paid ports, paid support,
+resale and distribution as part of a monetised offering. This applies even
+if users pay no separate fee for the covered contributions.
+
+A commercial licence must identify the permitted use and the agreed credit.
+Giving credit alone does not grant commercial permission. Neither silence
+nor a public fork constitutes approval. Request permission through the
+project maintainer at https://github.com/graemerycyk before proceeding.
+
+4. Credit and redistribution
+
+When sharing all or a substantial part of the covered contributions, with
+or without changes, include this licence, retain applicable notices and
+provide the following credit in a place users can reasonably find, such as
+the README, documentation, credits or About screen.
+
+    FM27 on iPad by @graemerycyk
+    https://github.com/graemerycyk/fm27-ipad
+
+Clearly identify your changes. Do not imply endorsement. Redistribute the
+covered contributions under these terms unless a separate written licence
+from graemerycyk permits otherwise. Mark your own terms separately for any
+new material you add. No permission to redistribute game files is implied.
+
+5. Reserved rights and warranty
+
+All rights in the covered contributions that are not expressly granted are
+reserved. This grant ends if you breach its conditions. Any rights you have
+under independent licences are unaffected.
+
+The covered contributions are provided as is, without warranty of any kind.
+To the fullest extent permitted by law, the licensor is not liable for any
+claim, loss or damage arising from their use or distribution.

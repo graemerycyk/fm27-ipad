@@ -1,0 +1,15 @@
+{
+  "fill": { "solid": "extended-srgb:0.15800,0.05500,0.28000,1.00000" },
+  "groups": [{
+    "layers": [{
+      "image-name":"FM27.png",
+      "name":"Football Manager 27",
+      "position":{"scale":1.0,"translation-in-points":[0,0]}
+    }],
+    "name": "FM27",
+    "shadow": {"kind":"neutral","opacity":0.0},
+    "specular": false,
+    "translucency":{"enabled":false,"value":0.0}
+  }],
+  "supported-platforms": {"squares":["iOS"]}
+}
